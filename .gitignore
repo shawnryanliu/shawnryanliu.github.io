@@ -1,0 +1,5 @@
+# 原始 iPhone 媒体文件（体积过大，已转换为 JPG）
+*.HEIC
+*.heic
+*.MOV
+*.mov
